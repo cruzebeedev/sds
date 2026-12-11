@@ -19,3 +19,12 @@ Open `index.html` in a browser.
 6. Wait for the Pages URL to appear. It will look like `https://YOUR-USERNAME.github.io/singh-driving-school/`.
 
 No build step, paid hosting, or framework required.
+
+
+## Business information prefilled
+- Address: Near Chawla Chowk, Phase 7, Sector 61, Sahibzada Ajit Singh Nagar, Punjab 160062
+- Phone: 098721 86831
+- Hours: Open · Closes 9 PM (as supplied)
+- Google rating: 4.9 from 1,723 reviews (as supplied)
+- Experience: 10+ years in business
+- Three customer review excerpts are included as supplied.
