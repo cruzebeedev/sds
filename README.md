@@ -1,30 +1,36 @@
-# Singh Driving School — GitHub Pages website
+# Singh Driving School website
 
-A responsive, static one-page website built with HTML, CSS and vanilla JavaScript.
+This is a free static website designed for GitHub Pages.
 
-## Preview locally
-Open `index.html` in a browser.
+## The only file you need to edit: `content.json`
 
-## Before publishing
-1. Add the school's phone number to `SCHOOL_PHONE` in `script.js` (digits only, with country code; India example: `919876543210`).
-2. Add a real hero photo at `assets/driving-hero.jpg` (recommended landscape photo of a learner with an instructor in a car). If you leave it out, the built-in graphic fallback appears.
-3. Update the page copy and contact details if needed.
+All website wording and business details are stored in the file named **content.json** in the main project folder. To make a change:
 
-## Publish free with GitHub Pages
-1. Create a new public GitHub repository, for example `singh-driving-school`.
-2. Upload all files and folders from this project to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch **main** and folder **/(root)**, then click **Save**.
-6. Wait for the Pages URL to appear. It will look like `https://YOUR-USERNAME.github.io/singh-driving-school/`.
+1. Open your GitHub repository.
+2. Click `content.json`.
+3. Click the pencil icon (Edit this file).
+4. Change only the text between quotation marks. Keep the key names, quotation marks, commas, and braces as they are.
+5. Click **Commit changes**. GitHub Pages will publish the update automatically.
 
-No build step, paid hosting, or framework required.
+You do not need to edit `index.html`, `style.css`, or `script.js`.
 
+### Examples
 
-## Business information prefilled
-- Address: Near Chawla Chowk, Phase 7, Sector 61, Sahibzada Ajit Singh Nagar, Punjab 160062
-- Phone: 098721 86831
-- Hours: Open · Closes 9 PM (as supplied)
-- Google rating: 4.9 from 1,723 reviews (as supplied)
-- Experience: 10+ years in business
-- Three customer review excerpts are included as supplied.
+- Change the main headline: edit `hero_heading`.
+- Change the phone number: edit `phone`.
+- Change WhatsApp: edit `whatsapp` using country code and digits only (example: `919876543210`).
+- Change the address: edit `address`.
+- Change opening hours: edit `opening_hours`.
+- Change a service description: edit `feature_one_description`, `feature_two_description`, or `feature_three_description`.
+- Change customer review text: edit the `review_*` fields.
+
+### Important
+
+- Keep the JSON format valid. Do not remove quotation marks or commas.
+- Phone and WhatsApp numbers should include the country code; WhatsApp should contain digits only.
+- `hero_image` is the path to the homepage image. Upload a new image into the `uploads` folder and update this value if you want to replace it.
+- Google rating and review text are manually entered details; they do not automatically sync with Google.
+
+## Publish with GitHub Pages
+
+In your GitHub repository, open **Settings → Pages** and select **Deploy from a branch**, choose the `main` branch and `/ (root)`, then Save.

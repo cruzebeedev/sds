@@ -12,15 +12,15 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="announcement"><span class="live-dot"></span> Learn confidently. Drive independently. <span class="announcement-tag">GOVT. REGISTERED</span></div>
+  <div class="announcement"><span class="live-dot"></span> <span data-content="announcement">Learn confidently. Drive independently.</span> <span class="announcement-tag" data-content="tagline">GOVT. REGISTERED</span></div>
   <header class="nav-wrap">
     <nav class="nav container">
       <a class="brand" href="#home" aria-label="Singh Driving School home">
         <span class="brand-mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 29.5 12.5 17c.8-2.2 2.7-3.5 5-3.5h13c2.3 0 4.2 1.3 5 3.5L40 29.5v7a2 2 0 0 1-2 2h-3a2 2 0 0 1-2-2v-2H15v2a2 2 0 0 1-2 2h-3a2 2 0 0 1-2-2v-7Z" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round"/><path d="m13 25 3-8h16l3 8H13Z" fill="currentColor" opacity=".35"/><path d="M14 29h20" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/><circle cx="15" cy="29" r="2" fill="currentColor"/><circle cx="33" cy="29" r="2" fill="currentColor"/></svg></span>
-        <span><strong>Singh</strong><small>DRIVING SCHOOL</small></span>
+        <span><strong data-content="brand_name">Singh</strong><small data-content="brand_subtitle">DRIVING SCHOOL</small></span>
       </a>
       <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <div class="nav-links"><a href="#why-us">Why us</a><a href="#courses">Training</a><a href="#facility">Facilities</a><a href="#reviews">Reviews</a><a href="#contact" class="nav-cta">Get in touch <span>↗</span></a></div>
+      <div class="nav-links"><a href="#why-us" data-content="nav_why">Why us</a><a href="#courses" data-content="nav_training">Training</a><a href="#facility" data-content="nav_facilities">Facilities</a><a href="#contact" class="nav-cta" data-content="nav_contact">Get in touch</a></div>
     </nav>
   </header>
 
@@ -29,62 +29,60 @@
       <div class="hero-glow"></div><div class="hero-grid"></div>
       <div class="container hero-inner">
         <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-line"></span> YOUR JOURNEY STARTS HERE</div>
-          <h1>Get behind<br>the wheel.<br><em>Own the road.</em></h1>
-          <p class="hero-lede">Build real confidence with patient guidance, practical driving lessons and support every step of the way.</p>
-          <div class="hero-actions"><a class="button button-primary" href="#contact">Start learning <span>↗</span></a><a class="text-link" href="#courses"><span class="play">▶</span> Explore training</a></div>
-          <div class="trust-row"><div class="trust-icon">✓</div><div><strong>Government Registered</strong><small>Learn with confidence and peace of mind</small></div></div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> <span data-content="hero_eyebrow">YOUR JOURNEY STARTS HERE</span></div>
+          <h1 data-content="hero_heading">Get behind the wheel. Own the road.</h1>
+          <p class="hero-lede" data-content="hero_description">Build real confidence with patient guidance, practical driving lessons and support every step of the way.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#contact" data-content="hero_primary_button">Start learning</a><a class="text-link" href="#courses" data-content="hero_secondary_button"><span class="play">▶</span> Explore training</a></div>
+          <div class="trust-row"><div class="trust-icon">✓</div><div><strong data-content="trust_title">Government Registered</strong><small data-content="trust_description">Learn with confidence and peace of mind</small></div></div>
         </div>
         <div class="hero-visual">
           <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
           <div class="photo-frame">
-            <img src="assets/driving-hero.jpg" alt="Driving instructor guiding a learner in a modern car" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
-            <div class="photo-fallback"><div class="road-sign">S</div><div class="fallback-car">🚘</div><span>YOUR ROAD TO CONFIDENCE</span></div>
+            <img src="assets/driving-hero.jpg" alt="Driving instructor guiding a learner in a modern car" id="hero-image" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+            <div class="photo-fallback"><div class="road-sign">S</div><div class="fallback-car">🚘</div><span data-content="hero_fallback_caption">YOUR ROAD TO CONFIDENCE</span></div>
           </div>
-          <div class="floating-card card-top"><span class="card-icon">✦</span><div><strong>Learn at your pace</strong><small>Friendly, patient guidance</small></div></div>
-          <div class="floating-card card-bottom"><span class="pickup-icon">⌖</span><div><strong>Pick-up & drop</strong><small>Convenience built in</small></div></div>
-          <div class="hero-number">01 <span>— DRIVE SMARTER</span></div>
+          <div class="floating-card card-top"><span class="card-icon">✦</span><div><strong data-content="floating_card_title">Learn at your pace</strong><small data-content="floating_card_description">Friendly, patient guidance</small></div></div>
+          <div class="floating-card card-bottom"><span class="pickup-icon">⌖</span><div><strong data-content="pickup_card_title">Pick-up & drop</strong><small data-content="pickup_card_description">Convenience built in</small></div></div>
+          <div class="hero-number">01 <span data-content="hero_number_label">— DRIVE SMARTER</span></div>
         </div>
       </div>
-      <div class="hero-bottom container"><span>CONFIDENCE IS A JOURNEY</span><span class="scroll-line"></span><span>SCROLL TO EXPLORE ↓</span></div>
+      <div class="hero-bottom container"><span data-content="hero_bottom_left">CONFIDENCE IS A JOURNEY</span><span class="scroll-line"></span><span data-content="hero_bottom_right">SCROLL TO EXPLORE ↓</span></div>
     </section>
 
     <section class="stats container" aria-label="Driving school highlights">
-      <div><strong>01</strong><span>Learn with<br>confidence</span></div><div><strong>02</strong><span>Practical, hands-on<br>training</span></div><div><strong>03</strong><span>Pick-up & drop<br>facility</span></div><div><strong>4.9★</strong><span>Google rating<br>1,723 reviews</span></div>
+      <div><strong data-content="stat_one_title">01</strong><span data-content="stat_one_text">Learn with confidence</span></div><div><strong data-content="stat_two_title">02</strong><span data-content="stat_two_text">Practical, hands-on training</span></div><div><strong data-content="stat_three_title">03</strong><span data-content="stat_three_text">Pick-up & drop facility</span></div><div><strong data-content="stat_four_title">04</strong><span data-content="stat_four_text">Government registered</span></div>
     </section>
 
     <section class="section why-section" id="why-us">
       <div class="container split">
-        <div><div class="eyebrow dark"><span class="eyebrow-line"></span> THE SINGH DIFFERENCE</div><h2>Good drivers<br>aren't born.<br><em>They're taught.</em></h2></div>
-        <div class="section-intro"><p>Learning to drive should feel exciting, not intimidating. At Singh Driving School, we focus on building the skills and confidence you need for the road ahead.</p><a class="arrow-link" href="#contact">Let's get you started <span>↗</span></a></div>
+        <div><div class="eyebrow dark"><span class="eyebrow-line"></span> <span data-content="why_eyebrow">THE SINGH DIFFERENCE</span></div><h2 data-content="why_heading">Good drivers aren't born. They're taught.</h2></div>
+        <div class="section-intro"><p data-content="why_description">Learning to drive should feel exciting, not intimidating. At Singh Driving School, we focus on building the skills and confidence you need for the road ahead.</p><a class="arrow-link" href="#contact" data-content="why_link">Let's get you started</a></div>
       </div>
       <div class="container feature-grid">
-        <article class="feature"><div class="feature-icon">◎</div><span class="feature-no">01 / GUIDANCE</span><h3>Patient instruction</h3><p>Clear, supportive guidance that helps you learn comfortably and confidently.</p></article>
-        <article class="feature"><div class="feature-icon">↗</div><span class="feature-no">02 / PRACTICE</span><h3>Practical experience</h3><p>Build essential driving skills through hands-on learning and road awareness.</p></article>
-        <article class="feature"><div class="feature-icon">⌖</div><span class="feature-no">03 / CONVENIENCE</span><h3>Pick-up & drop</h3><p>Make learning easier with a convenient pick-up and drop facility.</p></article>
+        <article class="feature"><div class="feature-icon">◎</div><span class="feature-no" data-content="feature_one_label">01 / GUIDANCE</span><h3 data-content="feature_one_title">Patient instruction</h3><p data-content="feature_one_description">Clear, supportive guidance that helps you learn comfortably and confidently.</p></article>
+        <article class="feature"><div class="feature-icon">↗</div><span class="feature-no" data-content="feature_two_label">02 / PRACTICE</span><h3 data-content="feature_two_title">Practical experience</h3><p data-content="feature_two_description">Build essential driving skills through hands-on learning and road awareness.</p></article>
+        <article class="feature"><div class="feature-icon">⌖</div><span class="feature-no" data-content="feature_three_label">03 / CONVENIENCE</span><h3 data-content="feature_three_title">Pick-up & drop</h3><p data-content="feature_three_description">Make learning easier with a convenient pick-up and drop facility.</p></article>
       </div>
     </section>
 
     <section class="training-section" id="courses">
       <div class="container training-inner">
-        <div class="eyebrow"><span class="eyebrow-line"></span> LEARN YOUR WAY</div>
-        <div class="training-heading"><h2>From first lesson<br>to <em>first drive.</em></h2><p>Whether you're starting from zero or looking to sharpen your skills, take the next step with a learning experience built around you.</p></div>
-        <div class="training-card"><div class="training-card-left"><span class="feature-no">YOUR NEXT CHAPTER</span><h3>Ready to take<br>the driver's seat?</h3><p>Get in touch to know more about training options, schedules and fees.</p><a class="button button-light" href="#contact">Enquire now <span>↗</span></a></div><div class="training-card-art"><div class="big-ring"></div><div class="road-path"></div><div class="art-car">🚗</div><span class="art-caption">START HERE →</span></div></div>
+        <div class="eyebrow"><span class="eyebrow-line"></span> <span data-content="training_eyebrow">LEARN YOUR WAY</span></div>
+        <div class="training-heading"><h2 data-content="training_heading">From first lesson to first drive.</h2><p data-content="training_description">Whether you're starting from zero or looking to sharpen your skills, take the next step with a learning experience built around you.</p></div>
+        <div class="training-card"><div class="training-card-left"><span class="feature-no" data-content="training_card_label">YOUR NEXT CHAPTER</span><h3 data-content="training_card_heading">Ready to take the driver's seat?</h3><p data-content="training_card_description">Get in touch to know more about training options, schedules and fees.</p><a class="button button-light" href="#contact" data-content="training_card_button">Enquire now</a></div><div class="training-card-art"><div class="big-ring"></div><div class="road-path"></div><div class="art-car">🚗</div><span class="art-caption" data-content="training_art_caption">START HERE →</span></div></div>
       </div>
     </section>
 
     <section class="section facility-section" id="facility">
       <div class="container facility">
-        <div class="facility-copy"><div class="eyebrow dark"><span class="eyebrow-line"></span> MORE THAN A LESSON</div><h2>We make getting<br>there <em>easier.</em></h2><p>Busy schedule? No problem. Ask us about our pick-up and drop facility and make your driving lessons more convenient.</p><a class="arrow-link" href="#contact">Ask about pick-up & drop <span>↗</span></a></div>
-        <div class="facility-visual"><div class="route route-a"></div><div class="route route-b"></div><div class="pin pin-start">A</div><div class="pin pin-end">B</div><div class="route-label"><span>⌖</span><div><b>Convenient pick-up</b><small>Ask us about availability</small></div></div><div class="mini-car">🚙</div></div>
+        <div class="facility-copy"><div class="eyebrow dark"><span class="eyebrow-line"></span> <span data-content="facility_eyebrow">MORE THAN A LESSON</span></div><h2 data-content="facility_heading">We make getting there easier.</h2><p data-content="facility_description">Busy schedule? No problem. Ask us about our pick-up and drop facility and make your driving lessons more convenient.</p><a class="arrow-link" href="#contact" data-content="facility_link">Ask about pick-up & drop</a></div>
+        <div class="facility-visual"><div class="route route-a"></div><div class="route route-b"></div><div class="pin pin-start" data-content="facility_pin_start">A</div><div class="pin pin-end" data-content="facility_pin_end">B</div><div class="route-label"><span>⌖</span><div><b data-content="facility_label_title">Convenient pick-up</b><small data-content="facility_label_description">Ask us about availability</small></div></div><div class="mini-car">🚙</div></div>
       </div>
     </section>
 
-
-    <section class="section reviews-section" id="reviews"><div class="container"><div class="eyebrow dark"><span class="eyebrow-line"></span> WORD ON THE ROAD</div><div class="reviews-heading"><div><h2>Trusted by learners.<br><em>Loved by locals.</em></h2><p>Real feedback shared by customers on Google.</p></div><a class="arrow-link" id="google-reviews-link" href="https://www.google.com/search?q=Singh+Driving+School+SAS+Nagar+reviews" target="_blank" rel="noopener">Read Google reviews <span>↗</span></a></div><div class="rating-summary"><strong id="google-rating">4.9</strong><span class="stars">★★★★★</span><small><span id="google-review-count">1,723</span> Google reviews</small></div><div class="review-grid"><article class="review-card"><div class="stars">★★★★★</div><p id="review-one-text">Home picking service is very good, and staff is very good and well experienced.</p><strong id="review-one-author">Neha Thakur</strong><small>Google review</small></article><article class="review-card"><div class="stars">★★★★★</div><p id="review-two-text">Excellent instructor and has full experience of this work, friendly nature.</p><strong id="review-two-author">Inderpreet Kaur</strong><small>Google review</small></article><article class="review-card"><div class="stars">★★★★★</div><p id="review-three-text">Trainers' patience and attention to detail gave me confidence.</p><strong id="review-three-author">Jashanpreet Singh</strong><small>Google review</small></article></div></div></section>
-    <section class="contact-section" id="contact"><div class="container contact-inner"><div><div class="eyebrow"><span class="eyebrow-line"></span> TAKE THE FIRST STEP</div><h2>Your new-found<br>freedom is <em>closer.</em></h2><p>Have a question or want to get started? Reach out to Singh Driving School today.</p></div><div class="contact-panel"><span class="contact-label">LET'S TALK</span><h3>Ready when you are.</h3><p>Call or message us to enquire about lessons, fees and pick-up & drop availability.</p><a class="button button-primary full" id="call-link" href="tel:">Call the school <span>↗</span></a><a class="button button-outline full" id="whatsapp-link" href="#" target="_blank" rel="noopener">Message on WhatsApp <span>↗</span></a><small class="edit-note" id="opening-hours">Open · Closes 9 PM</small><a class="address-link" id="address-link" href="#" target="_blank" rel="noopener">View location on Google Maps ↗</a></div></div></section>
+    <section class="contact-section" id="contact"><div class="container contact-inner"><div><div class="eyebrow"><span class="eyebrow-line"></span> <span data-content="contact_eyebrow">TAKE THE FIRST STEP</span></div><h2 data-content="contact_heading">Your new-found freedom is closer.</h2><p data-content="contact_description">Have a question or want to get started? Reach out to Singh Driving School today.</p></div><div class="contact-panel"><span class="contact-label" data-content="contact_panel_label">LET'S TALK</span><h3 data-content="contact_panel_heading">Ready when you are.</h3><p data-content="contact_panel_description">Call or message us to enquire about lessons, fees and pick-up & drop availability.</p><a class="button button-primary full" id="call-link" href="tel:" data-content="call_button">Call the school <span>↗</span></a><a class="button button-outline full" id="whatsapp-link" href="#" target="_blank" rel="noopener" data-content="whatsapp_button">Message on WhatsApp <span>↗</span></a></div></div></section>
   </main>
-  <footer><div class="container footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">S</span><span><strong>Singh</strong><small>DRIVING SCHOOL</small></span></a><span>GOVERNMENT REGISTERED · DRIVE WITH CONFIDENCE</span><a href="#home">BACK TO TOP ↑</a></div><div class="container copyright">© <span id="year"></span> Singh Driving School. All rights reserved.</div></footer>
+  <footer><div class="container footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">S</span><span><strong data-content="brand_name">Singh</strong><small data-content="brand_subtitle">DRIVING SCHOOL</small></span></a><span data-content="footer_tagline">GOVERNMENT REGISTERED · DRIVE WITH CONFIDENCE</span><a href="#home" data-content="footer_back_to_top">BACK TO TOP ↑</a></div><div class="container copyright">© <span id="year"></span> <span data-content="footer_school_name">Singh Driving School</span>. <span data-content="footer_copyright">All rights reserved.</span></div></footer>
   <script src="script.js"></script>
 </body>
 </html>
